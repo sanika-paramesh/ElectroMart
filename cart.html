@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroMart | Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">ElectroMart</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="compare.html">Compare</a>
+            <a href="cart.html" class="active">Cart <span class="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main class="container section">
+        <h1>Your Shopping Cart</h1>
+        <p class="muted">Your selected products will appear here.</p>
+
+        <div id="cart-items"></div>
+        <div id="cart-total" class="total-box"></div>
+        <button id="checkout-button" class="btn" onclick="checkout()">Place Order</button>
+        <p id="order-message" class="success-message"></p>
+    </main>
+
+    <footer>ElectroMart | Making everyday shopping simpler</footer>
+</body>
+</html>

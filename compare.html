@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroMart | Compare</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">ElectroMart</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="compare.html" class="active">Compare</a>
+            <a href="cart.html">Cart <span class="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main class="container section">
+        <h1>Compare Products</h1>
+        <p class="muted">Choose two products and compare their prices.</p>
+
+        <div class="compare-box">
+            <label for="product1">First Product</label>
+            <select id="product1">
+                <option value="1">Wireless Headphones</option>
+                <option value="2">Smart Watch</option>
+                <option value="3">Bluetooth Speaker</option>
+                <option value="4">Digital Camera</option>
+            </select>
+
+            <label for="product2">Second Product</label>
+            <select id="product2">
+                <option value="1">Wireless Headphones</option>
+                <option value="2" selected>Smart Watch</option>
+                <option value="3">Bluetooth Speaker</option>
+                <option value="4">Digital Camera</option>
+            </select>
+
+            <button class="btn" onclick="compareProducts()">Compare Now</button>
+
+            <div id="comparison-result" class="result-box">
+                Select two products and click Compare Now.
+            </div>
+        </div>
+    </main>
+
+    <footer>ElectroMart | Making everyday shopping simpler</footer>
+</body>
+</html>

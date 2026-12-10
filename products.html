@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroMart | Products</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">ElectroMart</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html" class="active">Products</a>
+            <a href="compare.html">Compare</a>
+            <a href="cart.html">Cart <span class="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main class="container section">
+        <h1>Our Products</h1>
+        <p class="muted">Explore our collection of everyday electronics.</p>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">🎧</div>
+                <h3>Wireless Headphones</h3>
+                <p>Comfortable sound for everyday listening.</p>
+                <p class="price">₹2,499</p>
+                <button class="small-btn" onclick="addToCart(1)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">⌚</div>
+                <h3>Smart Watch</h3>
+                <p>A little smarter, every day.</p>
+                <p class="price">₹3,299</p>
+                <button class="small-btn" onclick="addToCart(2)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🔊</div>
+                <h3>Bluetooth Speaker</h3>
+                <p>Small speaker, lovely sound.</p>
+                <p class="price">₹1,799</p>
+                <button class="small-btn" onclick="addToCart(3)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">📷</div>
+                <h3>Digital Camera</h3>
+                <p>Capture your favourite moments.</p>
+                <p class="price">₹5,999</p>
+                <button class="small-btn" onclick="addToCart(4)">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>ElectroMart | Making everyday shopping simpler</footer>
+</body>
+</html>
