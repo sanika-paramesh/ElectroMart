@@ -1,57 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ElectroMart | Home</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElectroMart | Shop Smart</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header class="navbar">
-        <a href="index.html" class="logo">ElectroMart</a>
-        <nav>
-            <a href="index.html" class="active">Home</a>
-            <a href="products.html">Products</a>
-            <a href="compare.html">Compare</a>
-            <a href="cart.html">Cart <span class="cart-count">0</span></a>
-        </nav>
-    </header>
+<body data-page="home">
+  <header id="header"></header>
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">YOUR HAPPY PLACE FOR TECHNOLOGY</span>
+        <h1>Technology made<br><span>beautifully simple.</span></h1>
+        <p>Discover your favourite gadgets, explore exciting choices and shop smarter with ElectroMart.</p>
+        <a href="products.html" class="btn">Explore Products →</a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-circle">🎧</div>
+        <span class="floating one">✨</span>
+        <span class="floating two">💗</span>
+        <span class="floating three">📱</span>
+      </div>
+    </section>
 
-    <main class="container">
-        <section class="hero">
-            <p class="eyebrow">A little something for your everyday tech needs</p>
-            <h1>Technology made simple.</h1>
-            <p>Discover useful gadgets, compare your favourites and find the perfect electronics for your everyday life.</p>
-            <a href="products.html" class="btn">Explore Products</a>
-        </section>
+    <section class="section">
+      <div class="section-heading">
+        <div><span class="eyebrow">EXPLORE</span><h2>Shop by category</h2></div>
+      </div>
+      <div class="category-grid" id="homeCategories"></div>
+    </section>
 
-        <section class="section">
-            <h2>A few favourites</h2>
-            <p class="muted">Some of our popular electronics picks.</p>
-            <div class="product-grid">
-                <div class="product-card">
-                    <div class="product-image">🎧</div>
-                    <h3>Wireless Headphones</h3>
-                    <p class="price">₹2,499</p>
-                    <a href="products.html" class="small-btn">View Product</a>
-                </div>
-                <div class="product-card">
-                    <div class="product-image">⌚</div>
-                    <h3>Smart Watch</h3>
-                    <p class="price">₹3,299</p>
-                    <a href="products.html" class="small-btn">View Product</a>
-                </div>
-                <div class="product-card">
-                    <div class="product-image">🔊</div>
-                    <h3>Bluetooth Speaker</h3>
-                    <p class="price">₹1,799</p>
-                    <a href="products.html" class="small-btn">View Product</a>
-                </div>
-            </div>
-        </section>
-    </main>
+    <section class="section">
+      <div class="section-heading">
+        <div><span class="eyebrow">HANDPICKED FOR YOU</span><h2>Trending products</h2></div>
+        <a href="products.html" class="text-link">View all →</a>
+      </div>
+      <div class="product-grid" id="featuredProducts"></div>
+    </section>
 
-    <footer>ElectroMart | Making everyday shopping simpler</footer>
+    <section class="promo">
+      <div><span class="eyebrow">A LITTLE SOMETHING FOR YOU</span>
+      <h2>Find your next favourite gadget.</h2>
+      <p>Great technology. Lovely choices. A happier shopping experience.</p>
+      <a href="products.html" class="btn">Shop now</a></div>
+      <div class="promo-icon">🛍️</div>
+    </section>
+  </main>
+  <footer id="footer"></footer>
+  <script src="script.js"></script>
 </body>
 </html>
